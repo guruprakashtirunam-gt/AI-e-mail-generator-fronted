@@ -7,4 +7,4 @@
 //   (relative URLs) or set to 'http://127.0.0.1:5000'.
 // - Production on Render: set this to your deployed backend's URL,
 //   e.g. 'https://your-backend.onrender.com' (no trailing slash).
-window.API_BASE_URL = '';
+window.API_BASE_URL = 'https://ai-e-mail-generator-backend-code-2.onrender.com';
